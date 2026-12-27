@@ -1,8 +1,8 @@
 ---
 title: Greet with warmth
 date: 2026-12-27
-issue: null
-pr: null
+issue: 10
+pr: 9
 ---
 
 # Greet with warmth
