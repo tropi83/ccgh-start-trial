@@ -3,10 +3,10 @@ title: Greet the reader
 order: 1
 issue: 3
 github:
-  state: null
+  state: open
   pr: 5
   merged_at: 2026-12-27T20:21:40Z
-  synced_at: 2026-12-27T20:22:02.495Z
+  synced_at: 2026-12-27T20:22:08.151Z
 ---
 
 # Greet the reader

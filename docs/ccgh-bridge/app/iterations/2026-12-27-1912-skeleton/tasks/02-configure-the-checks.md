@@ -3,10 +3,10 @@ title: Configure the checks
 order: 2
 issue: 4
 github:
-  state: null
+  state: open
   pr: null
   merged_at: null
-  synced_at: null
+  synced_at: 2026-12-27T20:22:08.147Z
 ---
 
 # Configure the checks
