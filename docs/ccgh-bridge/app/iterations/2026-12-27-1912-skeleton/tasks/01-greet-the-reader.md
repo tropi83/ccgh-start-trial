@@ -4,9 +4,9 @@ order: 1
 issue: 3
 github:
   state: null
-  pr: null
-  merged_at: null
-  synced_at: null
+  pr: 5
+  merged_at: 2026-12-27T20:21:40Z
+  synced_at: 2026-12-27T20:22:02.495Z
 ---
 
 # Greet the reader
