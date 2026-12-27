@@ -29,3 +29,5 @@ jobs:
         uses: Hova25/ccgh-bridge@738aaef9775d59af018495dddb51f0c91c9930a1
         with:
           command: require-a-home
+
+      - run: git --version
