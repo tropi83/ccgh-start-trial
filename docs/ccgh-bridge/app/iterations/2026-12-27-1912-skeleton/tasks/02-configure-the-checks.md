@@ -4,9 +4,9 @@ order: 2
 issue: 4
 github:
   state: open
-  pr: null
-  merged_at: null
-  synced_at: 2026-12-27T20:22:08.147Z
+  pr: 6
+  merged_at: 2026-12-27T20:22:27Z
+  synced_at: 2026-12-27T20:22:47.324Z
 ---
 
 # Configure the checks
