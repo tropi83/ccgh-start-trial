@@ -1,12 +1,12 @@
 ---
 title: Configure the checks
 order: 2
-issue: null
+issue: 4
 github:
-  state: null
-  pr: null
-  merged_at: null
-  synced_at: null
+  state: open
+  pr: 6
+  merged_at: 2026-12-27T20:22:27Z
+  synced_at: 2026-12-27T20:22:47.324Z
 ---
 
 # Configure the checks

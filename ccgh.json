@@ -3,5 +3,8 @@
   "base": "main",
   "language": {
     "refuse": []
-  }
+  },
+  "check": [
+    "git --version"
+  ]
 }

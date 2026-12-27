@@ -1,10 +1,15 @@
 ---
 title: Skeleton
-status: ready
+status: active
 depends_on: []
 impacts: []
 validated_by: tropi83
 validated_at: 2026-12-27T19:15:10.679Z
+launched_by: tropi83
+launched_at: 2026-12-27T19:28:47.116Z
+launched_tasks:
+  - tasks/01-greet-the-reader.md
+  - tasks/02-configure-the-checks.md
 ---
 
 # Skeleton
