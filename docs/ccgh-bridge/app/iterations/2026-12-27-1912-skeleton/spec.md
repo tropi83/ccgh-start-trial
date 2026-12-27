@@ -1,8 +1,10 @@
 ---
 title: Skeleton
-status: draft
+status: ready
 depends_on: []
 impacts: []
+validated_by: tropi83
+validated_at: 2026-12-27T19:15:10.679Z
 ---
 
 # Skeleton
