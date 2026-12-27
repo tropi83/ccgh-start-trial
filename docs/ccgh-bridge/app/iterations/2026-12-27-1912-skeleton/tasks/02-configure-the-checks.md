@@ -1,7 +1,7 @@
 ---
 title: Configure the checks
 order: 2
-issue: null
+issue: 4
 github:
   state: null
   pr: null
