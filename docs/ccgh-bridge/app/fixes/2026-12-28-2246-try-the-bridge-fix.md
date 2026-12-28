@@ -1,8 +1,8 @@
 ---
 title: Try the bridge fix
 date: 2026-12-28
-issue: null
-pr: null
+issue: 19
+pr: 18
 ---
 
 # Try the bridge fix
