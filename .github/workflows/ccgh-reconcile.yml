@@ -20,6 +20,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: Hova25/ccgh-bridge@738aaef9775d59af018495dddb51f0c91c9930a1
+      - uses: Hova25/ccgh-bridge@787c16eedc514c7f9b5a665c44f44dad04eae9b3
         with:
           command: bridge reconcile
