@@ -1,10 +1,14 @@
 ---
 title: Copied task
-status: ready
+status: active
 depends_on: []
 impacts: []
 validated_by: tropi83
 validated_at: 2026-12-29T13:46:03.325Z
+launched_by: tropi83
+launched_at: 2026-12-29T13:47:11.540Z
+launched_tasks:
+  - tasks/01-say-goodbye.md
 ---
 
 # Copied task
