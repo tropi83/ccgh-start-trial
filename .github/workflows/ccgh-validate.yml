@@ -18,7 +18,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: Hova25/ccgh-bridge@24c6242634c7bf53ac7ca1d824146f2712d43b26
+      - uses: Hova25/ccgh-bridge@01d321db895ba0f4cc9d5e6884f722186aaca9d6
         with:
           command: validate
 
@@ -26,7 +26,7 @@ jobs:
       # git: nothing the pull request carries travels through a command line.
       - name: Every change belongs to an iteration or a fix
         if: github.event_name == 'pull_request'
-        uses: Hova25/ccgh-bridge@24c6242634c7bf53ac7ca1d824146f2712d43b26
+        uses: Hova25/ccgh-bridge@01d321db895ba0f4cc9d5e6884f722186aaca9d6
         with:
           command: require-a-home
 
