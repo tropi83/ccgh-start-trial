@@ -1,7 +1,7 @@
 ---
 title: Say goodbye
 order: 1
-issue: null
+issue: 50
 github:
   state: null
   pr: null
