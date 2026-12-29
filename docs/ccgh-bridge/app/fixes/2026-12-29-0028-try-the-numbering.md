@@ -1,8 +1,8 @@
 ---
 title: Try the numbering of records taken over
 date: 2026-12-29
-issue: null
-pr: null
+issue: 28
+pr: 27
 ---
 
 # Try the numbering of records taken over
