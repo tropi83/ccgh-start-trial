@@ -1,8 +1,10 @@
 ---
 title: Copied task
-status: draft
+status: ready
 depends_on: []
 impacts: []
+validated_by: tropi83
+validated_at: 2026-12-29T13:46:03.325Z
 ---
 
 # Copied task
