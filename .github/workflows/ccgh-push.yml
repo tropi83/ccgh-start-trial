@@ -24,6 +24,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: Hova25/ccgh-bridge@24c6242634c7bf53ac7ca1d824146f2712d43b26
+      - uses: tropi83/ccgh-start-trial@dcc236fb58ce131151f912cbdb3c39e619f7fb0d
         with:
           command: bridge push
